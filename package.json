@@ -1,0 +1,24 @@
+{
+  "name": "new-folder",
+  "version": "1.0.0",
+  "description": "",
+  "main": "student.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jakilankikarthik-max/QUICK_MART.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/jakilankikarthik-max/QUICK_MART/issues"
+  },
+  "homepage": "https://github.com/jakilankikarthik-max/QUICK_MART#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
